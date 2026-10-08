@@ -1,96 +1,11 @@
 {
-  "updated_at": "2026-10-01",
+  "updated_at": "2026-10-08",
   "sources": [
     "Cinemark"
   ],
   "cartelera": [
     {
       "name": "Avengers Doomsday",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Duna Parte 3",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Avengers Endgame Bonus",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Verity la Sombra de un Engano",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Puella Magi Madoka Magica Walpurgisnacht Rising",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Digger",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Los Juegos del Hambre Sinsajo Pt1 2014",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Vertigo 2 Punto Muerto",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Street Fighter",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Los Juegos del Hambre en Llamas 2013",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Resident Evil Noche Cero",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "El Corazon de la Bestia",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Linkin Park Unshatter",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Hangar Rojo",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Coraline 2009",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Los Boxtrolls 2014",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Paranorman 2012",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Queen Budapest",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -105,7 +20,22 @@
       "platform": "Cinemark"
     },
     {
+      "name": "Duna Parte 3",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Los Juegos del Hambre Sinsajo Pt1 2014",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
       "name": "Blue Lock",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Street Fighter",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -115,17 +45,32 @@
       "platform": "Cinemark"
     },
     {
+      "name": "Resident Evil Noche Cero",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Avengers Endgame Bonus",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "El Corazon de la Bestia",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Tres Adioses",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
       "name": "Aniquilacion",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
     {
-      "name": "El Heladero",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "La Isla Olvidada",
+      "name": "Queen Budapest",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -145,12 +90,62 @@
       "platform": "Cinemark"
     },
     {
+      "name": "El Exorcista 2000",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "La Noche de la Expiacion 2013",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Pesadilla en Elm Street 1984",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Escuela de Monstruos",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Vertigo 2 Punto Muerto",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Digger",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Verity la Sombra de un Engano",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Puella Magi Madoka Magica Walpurgisnacht Rising",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Hangar Rojo",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
       "name": "Kalkutun Juicio a los Brujos",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
     {
       "name": "El Arbol Magico",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "El Poder de la Red",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -165,17 +160,37 @@
       "platform": "Cinemark"
     },
     {
+      "name": "Quiero Tu Sexo",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Shrek 2001",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Obsesion",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
       "name": "Los Otros 2001",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
     {
-      "name": "Hechizo de Amor la Magia Continua",
+      "name": "La Isla Olvidada",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
     {
       "name": "Bts World Tour Arirang in B Aires Live Viewing",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Hybe Cheering Party",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -191,11 +206,6 @@
     },
     {
       "name": "Enhypen World Tour Blood Saga",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Hybe Cheering Party",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -225,6 +235,16 @@
       "platform": "Cinemark"
     },
     {
+      "name": "Jovenes Brujas 1996",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "El Exorcista de Papa 2023",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
       "name": "Bts World Tour Arirang in Sao Paulo Live Viewing",
       "emoji": "🎟️",
       "platform": "Cinemark"
@@ -240,6 +260,11 @@
       "platform": "Cinemark"
     },
     {
+      "name": "Caballo Salvaje Nueve",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
       "name": "El Gato Con Sombrero",
       "emoji": "🎟️",
       "platform": "Cinemark"
@@ -250,12 +275,12 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Quiero Tu Sexo",
+      "name": "Hechizo de Amor la Magia Continua",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
     {
-      "name": "Coyote Vs Acme",
+      "name": "Stray Kids World Tour Run It Live Viewing",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -270,11 +295,6 @@
       "platform": "Cinemark"
     },
     {
-      "name": "La Noche del Demonio Estan Entre Nosotros",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
       "name": "Yo Soy Rocky",
       "emoji": "🎟️",
       "platform": "Cinemark"
@@ -285,7 +305,7 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Paw Patrol la Dino Pelicula",
+      "name": "Coyote Vs Acme",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -300,12 +320,27 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Spider Man un Nuevo Dia",
+      "name": "La Noche del Demonio Estan Entre Nosotros",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "One Piece Aventura en la Isla Espiral 2001",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Paw Patrol la Dino Pelicula",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
     {
       "name": "La Psicopata",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Spider Man un Nuevo Dia",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
