@@ -1,16 +1,26 @@
 {
-  "updated_at": "2026-10-22",
+  "updated_at": "2026-10-29",
   "sources": [
     "Cinemark"
   ],
   "cartelera": [
+    {
+      "name": "Bts World Tour Arirang in Sao Paulo Live Viewing",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
     {
       "name": "Stray Kids World Tour Run It Live Viewing",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
     {
-      "name": "Everest la Otra Cara",
+      "name": "Exo Planet 6 Exhorizon Dot in Cinemas",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Wildwood el Bosque Salvaje",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -20,12 +30,22 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Rocky 1976",
+      "name": "Ozzy Black Sabbath Back to the Beginning",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
     {
-      "name": "Bts World Tour Arirang in B Aires Live Viewing",
+      "name": "Sensatez y Sentimiento",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Caballo Salvaje Nueve",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Estacion Zombie 2016",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -35,57 +55,12 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Shrek 2001",
+      "name": "Rammstein Live in Mexico City",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
     {
-      "name": "Kalkutun Juicio a los Brujos",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "El Poder de la Red",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Street Fighter",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Terror en el Amazonas",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Quiero Tu Sexo",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Obsesion",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Los Otros 2001",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "La Busqueda del Otro",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Tierra de Mi Padre",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Hybe Cheering Party",
+      "name": "Everest la Otra Cara",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -105,12 +80,7 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Ozzy Black Sabbath Back to the Beginning",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Estacion Zombie 2016",
+      "name": "Hybe Cheering Party",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -120,12 +90,7 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Wildwood el Bosque Salvaje",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Sensatez y Sentimiento",
+      "name": "Pinocho Sin Cuerdas",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -140,37 +105,7 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Bts World Tour Arirang in Sao Paulo Live Viewing",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "La Caida de la Ballena",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Los Juegos del Hambre Sinsajo Pt2 2015",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Escuela de Monstruos",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Rammstein Live in Mexico City",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
       "name": "George Michael the Faith Tour",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Caballo Salvaje Nueve",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -180,22 +115,32 @@
       "platform": "Cinemark"
     },
     {
+      "name": "Rocky 1976",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
       "name": "Cocaina Negra",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
     {
-      "name": "Madre Siniestra",
+      "name": "Kalkutun Juicio a los Brujos",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
     {
-      "name": "Cars 2006",
+      "name": "Shrek 2001",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
     {
-      "name": "Exo Planet 6 Exhorizon Dot in Cinemas",
+      "name": "Obsesion",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Los Otros 2001",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -220,12 +165,17 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Digger",
+      "name": "Street Fighter",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
     {
-      "name": "Verity la Sombra de un Engano",
+      "name": "La Caida de la Ballena",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Escuela de Monstruos",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -235,7 +185,12 @@
       "platform": "Cinemark"
     },
     {
-      "name": "El Corazon de la Bestia",
+      "name": "Madre Siniestra",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Cars 2006",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -255,7 +210,17 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Resident Evil Noche Cero",
+      "name": "Digger",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Verity la Sombra de un Engano",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Noche Sin Paz 2",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -265,7 +230,27 @@
       "platform": "Cinemark"
     },
     {
+      "name": "La Caja del Demonio",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "El Corazon de la Bestia",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
       "name": "La Psicopata",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Gohan",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Resident Evil Noche Cero",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -280,17 +265,12 @@
       "platform": "Cinemark"
     },
     {
+      "name": "Jumanji en el Mundo Real",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
       "name": "Coyote Vs Acme",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "La Noche del Demonio Estan Entre Nosotros",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Paw Patrol la Dino Pelicula",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
