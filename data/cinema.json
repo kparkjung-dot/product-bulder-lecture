@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-05",
+  "updated_at": "2026-11-12",
   "sources": [
     "Cinemark"
   ],
@@ -10,22 +10,22 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Stray Kids World Tour Run It Live Viewing",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Exo Planet 6 Exhorizon Dot in Cinemas",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
       "name": "Bts World Tour Arirang in Kaohsiung Live Viewing",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
     {
+      "name": "Nmixx Episode 1 Zero Frontier Live Viewing",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
       "name": "Bts World Tour Arirang in Jakarta Live Viewing",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Yo Soy Rocky",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -45,31 +45,6 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Rammstein Live in Mexico City",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Rocky 1976",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "George Michael the Faith Tour",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Cocaina Negra",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Ju on el Aro 2002",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
       "name": "Como Robar un Banco",
       "emoji": "🎟️",
       "platform": "Cinemark"
@@ -80,32 +55,12 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Yo Soy Rocky",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
       "name": "Akira 4k 1988",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
     {
-      "name": "Estacion Zombie 2016",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Entrega Al Limite",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Wildwood el Bosque Salvaje",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Sensatez y Sentimiento",
+      "name": "Ju on el Grito 2002",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -115,17 +70,7 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Kalkutun Juicio a los Brujos",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Clayface",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Shrek 2001",
+      "name": "Cocaina Negra",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -150,12 +95,12 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Street Fighter",
+      "name": "Wildwood el Bosque Salvaje",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
     {
-      "name": "Escuela de Monstruos",
+      "name": "Sensatez y Sentimiento",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -180,12 +125,17 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Madre Siniestra",
+      "name": "Kalkutun Juicio a los Brujos",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
     {
-      "name": "Cars 2006",
+      "name": "Clayface",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Shrek 2001",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -200,11 +150,6 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Verity la Sombra de un Engano",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
       "name": "Avengers Doomsday",
       "emoji": "🎟️",
       "platform": "Cinemark"
@@ -215,12 +160,17 @@
       "platform": "Cinemark"
     },
     {
-      "name": "El Corazon de la Bestia",
+      "name": "Madre Siniestra",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
     {
-      "name": "Resident Evil Noche Cero",
+      "name": "Cars 2006",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Verity la Sombra de un Engano",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -230,7 +180,17 @@
       "platform": "Cinemark"
     },
     {
+      "name": "El Corazon de la Bestia",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
       "name": "Werwulf",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Resident Evil Noche Cero",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -245,12 +205,7 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Elsinore 2d Sub",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Spider Man un Nuevo Dia",
+      "name": "Elsinore",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
