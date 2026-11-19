@@ -1,14 +1,9 @@
 {
-  "updated_at": "2026-11-12",
+  "updated_at": "2026-11-19",
   "sources": [
     "Cinemark"
   ],
   "cartelera": [
-    {
-      "name": "Los Juegos del Hambre Amanecer en la Cosecha",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
     {
       "name": "Bts World Tour Arirang in Kaohsiung Live Viewing",
       "emoji": "🎟️",
@@ -25,7 +20,7 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Yo Soy Rocky",
+      "name": "Los Juegos del Hambre Amanecer en la Cosecha",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -40,37 +35,7 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Caballo Salvaje Nueve",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Como Robar un Banco",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Ebenezer los Fantasmas de Navidad",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Akira 4k 1988",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Ju on el Grito 2002",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
       "name": "Minotauro",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Cocaina Negra",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -95,12 +60,22 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Wildwood el Bosque Salvaje",
+      "name": "Como Robar un Banco",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
     {
-      "name": "Sensatez y Sentimiento",
+      "name": "Ebenezer los Fantasmas de Navidad",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Yo Soy Rocky",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Akira 4k 1988",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -115,12 +90,77 @@
       "platform": "Cinemark"
     },
     {
+      "name": "Shaun el Cordero el Monstruo de Mossy Bottom",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
       "name": "La Caja del Demonio",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
     {
       "name": "Puedes Verlo Todo",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Spider Man un Nuevo Nuevo Dia",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Duna Parte 1 2021",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Caballo Salvaje Nueve",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Behemoth una Vida en Piezas",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "La Psicopata",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Gohan",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Realmente Amor 2003",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Duna Parte 2 2024",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "El Angel Guardian",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Wildwood el Bosque Salvaje",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Avengers Doomsday",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Duna Parte 3",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -140,22 +180,12 @@
       "platform": "Cinemark"
     },
     {
-      "name": "La Psicopata",
+      "name": "Jumanji en el Mundo Real",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
     {
-      "name": "Gohan",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Avengers Doomsday",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Duna Parte 3",
+      "name": "Sanguine",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -165,7 +195,17 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Cars 2006",
+      "name": "Werwulf",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Angry Birds 3 la Pelicula",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "La Bestia Bajo Fuego",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -175,7 +215,17 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Jumanji en el Mundo Real",
+      "name": "Superthings la Pelicula",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Beekeeper 2 Sin Piedad",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Hijos de Sangre y Hueso",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -185,7 +235,12 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Werwulf",
+      "name": "La Bola Negra",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "El Gran Debut",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -195,17 +250,37 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Superthings la Pelicula",
+      "name": "La Era del Hielo Mundo de Lava",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
     {
-      "name": "Coyote Vs Acme",
+      "name": "Rastro Mortal",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Wicker el Hombre de Mis Fantasias",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
     {
       "name": "Elsinore",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Nunca Olvides Que Te Quiero",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "El Nacimiento de Cristo",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Gatto",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
