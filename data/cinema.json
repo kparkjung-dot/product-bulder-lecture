@@ -1,21 +1,16 @@
 {
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-12-04",
   "sources": [
     "Cinemark"
   ],
   "cartelera": [
-    {
-      "name": "Nmixx Episode 1 Zero Frontier Live Viewing",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
     {
       "name": "Bts World Tour Arirang in Jakarta Live Viewing",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
     {
-      "name": "Hechizo Bienvenidos a Hexe",
+      "name": "Spider Man un Nuevo Nuevo Dia",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -25,27 +20,27 @@
       "platform": "Cinemark"
     },
     {
-      "name": "La Nueva Focker",
+      "name": "Puedes Verlo Todo",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
     {
-      "name": "Sacrificio los Elegidos",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Ramayana el Nacimiento de una Leyenda",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Noche Sin Paz 2",
+      "name": "Hechizo Bienvenidos a Hexe",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
     {
       "name": "One Piece Doble Aventura",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Duna Parte 1 2021",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Noche Sin Paz 2",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -56,21 +51,6 @@
     },
     {
       "name": "La Caja del Demonio",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Puedes Verlo Todo",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Spider Man un Nuevo Nuevo Dia",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Duna Parte 1 2021",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -100,12 +80,12 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Ebenezer los Fantasmas de Navidad",
+      "name": "Godzilla Minus Zero Color",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
     {
-      "name": "Yo Soy Rocky",
+      "name": "La Nueva Focker",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -116,6 +96,31 @@
     },
     {
       "name": "Duna Parte 3",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "La Ultima Entrega",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Ebenezer los Fantasmas de Navidad",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Yo Soy Rocky",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Jumanji en el Mundo Real",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Sanguine",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -135,36 +140,6 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Wildwood el Bosque Salvaje",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Maestros del Crimen",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Jumanji en el Mundo Real",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Sanguine",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Clayface",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Tigre de Papel",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
       "name": "Angry Birds 3 la Pelicula",
       "emoji": "🎟️",
       "platform": "Cinemark"
@@ -180,7 +155,12 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Pendulum",
+      "name": "Tigre de Papel",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Wildwood el Bosque Salvaje",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -200,17 +180,12 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Madre Siniestra",
+      "name": "La Bola Negra",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
     {
       "name": "El Gran Debut",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "La Bola Negra",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -230,7 +205,7 @@
       "platform": "Cinemark"
     },
     {
-      "name": "El Corazon de la Bestia",
+      "name": "Madre Siniestra",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -250,6 +225,11 @@
       "platform": "Cinemark"
     },
     {
+      "name": "Artificial",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
       "name": "Fjord",
       "emoji": "🎟️",
       "platform": "Cinemark"
@@ -261,6 +241,16 @@
     },
     {
       "name": "Gatto",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Pendulum",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Maestros del Crimen",
       "emoji": "🎟️",
       "platform": "Cinemark"
     }
