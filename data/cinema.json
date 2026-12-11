@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-11",
   "sources": [
     "Cinemark"
   ],
@@ -10,7 +10,7 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Spider Man un Nuevo Nuevo Dia",
+      "name": "Avengers Doomsday",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -20,7 +20,12 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Puedes Verlo Todo",
+      "name": "Duna Parte 3",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Spider Man un Nuevo Nuevo Dia",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -30,27 +35,7 @@
       "platform": "Cinemark"
     },
     {
-      "name": "One Piece Doble Aventura",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Duna Parte 1 2021",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Noche Sin Paz 2",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Shaun el Cordero el Monstruo de Mossy Bottom",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "La Caja del Demonio",
+      "name": "Godzilla Minus Zero Color",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -80,37 +65,22 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Godzilla Minus Zero Color",
+      "name": "Noche Sin Paz 2",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "La Caja del Demonio",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Puedes Verlo Todo",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
     {
       "name": "La Nueva Focker",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Avengers Doomsday",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Duna Parte 3",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "La Ultima Entrega",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Ebenezer los Fantasmas de Navidad",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Yo Soy Rocky",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -121,21 +91,6 @@
     },
     {
       "name": "Sanguine",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Caballo Salvaje Nueve",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "El Gato Con Sombrero",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Godzilla Minus Zero",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -160,7 +115,12 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Wildwood el Bosque Salvaje",
+      "name": "Ebenezer los Fantasmas de Navidad",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Yo Soy Rocky",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -180,7 +140,27 @@
       "platform": "Cinemark"
     },
     {
+      "name": "Caballo Salvaje Nueve",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "El Gato Con Sombrero",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Godzilla Minus Zero",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
       "name": "La Bola Negra",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "La Ultima Entrega",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -201,11 +181,6 @@
     },
     {
       "name": "Wicker el Hombre de Mis Fantasias",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Madre Siniestra",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
