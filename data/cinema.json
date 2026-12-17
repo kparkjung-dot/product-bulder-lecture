@@ -1,86 +1,21 @@
 {
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-17",
   "sources": [
     "Cinemark"
   ],
   "cartelera": [
-    {
-      "name": "Bts World Tour Arirang in Jakarta Live Viewing",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
     {
       "name": "Avengers Doomsday",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
     {
-      "name": "Los Juegos del Hambre Amanecer en la Cosecha",
+      "name": "Bts World Tour Arirang in Jakarta Live Viewing",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
     {
       "name": "Duna Parte 3",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Spider Man un Nuevo Nuevo Dia",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Hechizo Bienvenidos a Hexe",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Godzilla Minus Zero Color",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Behemoth una Vida en Piezas",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "La Psicopata",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Realmente Amor 2003",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Duna Parte 2 2024",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "El Angel Guardian",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Noche Sin Paz 2",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "La Caja del Demonio",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Puedes Verlo Todo",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "La Nueva Focker",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -91,6 +26,21 @@
     },
     {
       "name": "Sanguine",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Puedes Verlo Todo",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Spider Man un Nuevo Nuevo Dia",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Guerra de Verano",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -115,12 +65,12 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Ebenezer los Fantasmas de Navidad",
+      "name": "Hechizo Bienvenidos a Hexe",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
     {
-      "name": "Yo Soy Rocky",
+      "name": "La Nueva Focker",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -140,17 +90,7 @@
       "platform": "Cinemark"
     },
     {
-      "name": "Caballo Salvaje Nueve",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "El Gato Con Sombrero",
-      "emoji": "🎟️",
-      "platform": "Cinemark"
-    },
-    {
-      "name": "Godzilla Minus Zero",
+      "name": "Los Juegos del Hambre Amanecer en la Cosecha",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -185,6 +125,16 @@
       "platform": "Cinemark"
     },
     {
+      "name": "El Gato Con Sombrero",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Rio Nadie Escuchara Tus Gritos",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
       "name": "El Nacimiento de Cristo",
       "emoji": "🎟️",
       "platform": "Cinemark"
@@ -205,7 +155,17 @@
       "platform": "Cinemark"
     },
     {
+      "name": "La la Land 2006",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
       "name": "Fjord",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Star Wars Episodio Iv 1977",
       "emoji": "🎟️",
       "platform": "Cinemark"
     },
@@ -226,6 +186,11 @@
     },
     {
       "name": "Maestros del Crimen",
+      "emoji": "🎟️",
+      "platform": "Cinemark"
+    },
+    {
+      "name": "Star Wars Starfighter",
       "emoji": "🎟️",
       "platform": "Cinemark"
     }
